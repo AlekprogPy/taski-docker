@@ -67,7 +67,7 @@ jobs:
         with:
           context: ./backend/
           push: true
-          tags: alekorig/t_b_i:latest 
+          tags: alekorog/t_b_i:latest 
 		  
   frontend_tests:
     runs-on: ubuntu-latest
